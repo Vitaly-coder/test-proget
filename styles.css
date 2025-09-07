@@ -1,0 +1,21 @@
+:root {
+  --brand: #1e90ff;
+  --bg: #0b1220;
+}
+
+html, body {
+  height: 100%;
+}
+
+body {
+  margin: 0;
+  display: grid;
+  gap: 20px;
+  place-items: center;   
+  background: var(--bg);
+
+}
+
+h1, h2, h3, h4, h5, h6 {
+  color: var(--brand);
+}
